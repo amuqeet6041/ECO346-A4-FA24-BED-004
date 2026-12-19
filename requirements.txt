@@ -1,0 +1,5 @@
+geopandas
+mapclassify
+matplotlib
+numpy
+pandas
